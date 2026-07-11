@@ -6,5 +6,16 @@
     "schema": "backend/prisma/schema.prisma"
   },
   "devDependencies": {
+    "@4tw/cypress-drag-drop": "^2.3.1",
+    "cypress": "^15.18.1",
+    "cypress-real-events": "^1.15.0"
+  },
+  "scripts": {
+    "cypress:open": "cypress open",
+    "cypress:run": "cypress run",
+    "cypress:run:position": "cypress run --spec cypress/integration/position.spec.js",
+    "cypress:run:spike": "cypress run --spec cypress/integration/position.spec.js",
+    "test:e2e": "cypress run",
+    "test:e2e:smoke": "cypress run --spec cypress/integration/position.spec.js"
   }
 }

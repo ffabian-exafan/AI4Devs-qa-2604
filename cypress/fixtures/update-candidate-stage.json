@@ -1,0 +1,11 @@
+{
+  "message": "Candidate stage updated successfully",
+  "data": {
+    "id": 4,
+    "positionId": 1,
+    "candidateId": 3,
+    "applicationDate": "2024-05-28T10:00:00.000Z",
+    "currentInterviewStep": 2,
+    "notes": null
+  }
+}

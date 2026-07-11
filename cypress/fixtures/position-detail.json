@@ -1,0 +1,29 @@
+{
+  "positionId": 1,
+  "title": "Senior Full-Stack Engineer",
+  "stages": [
+    { "name": "Initial Screening", "droppableIndex": "0" },
+    { "name": "Technical Interview", "droppableIndex": "1" },
+    { "name": "Manager Interview", "droppableIndex": "2" }
+  ],
+  "candidates": [
+    {
+      "name": "Carlos García",
+      "id": "3",
+      "applicationId": 4,
+      "column": "Initial Screening"
+    },
+    {
+      "name": "John Doe",
+      "id": "1",
+      "applicationId": 1,
+      "column": "Technical Interview"
+    },
+    {
+      "name": "Jane Smith",
+      "id": "2",
+      "applicationId": 3,
+      "column": "Technical Interview"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": 1,
+  "firstName": "John",
+  "lastName": "Doe",
+  "email": "john.doe@gmail.com",
+  "phone": "1234567890",
+  "address": "123 Main St",
+  "educations": [
+    {
+      "id": 1,
+      "institution": "University A",
+      "title": "BSc Computer Science",
+      "startDate": "2015-09-01T00:00:00.000Z",
+      "endDate": "2019-06-01T00:00:00.000Z"
+    }
+  ],
+  "workExperiences": [
+    {
+      "id": 1,
+      "company": "Eventbrite",
+      "position": "Software Developer",
+      "description": "Developed web applications",
+      "startDate": "2019-07-01T00:00:00.000Z",
+      "endDate": "2021-08-01T00:00:00.000Z"
+    }
+  ],
+  "resumes": [
+    {
+      "id": 1,
+      "filePath": "/resumes/john_doe.pdf",
+      "fileType": "application/pdf",
+      "uploadDate": "2024-05-28T10:00:00.000Z"
+    }
+  ],
+  "applications": [
+    {
+      "id": 1,
+      "applicationDate": "2024-05-28T10:00:00.000Z",
+      "position": {
+        "title": "Senior Full-Stack Engineer"
+      },
+      "interviews": []
+    }
+  ]
+}
